@@ -1,0 +1,27 @@
+name: "💡 Proposer une amélioration / Suggest an improvement"
+description: "Une idée, une fonction qui manque / An idea or a missing feature"
+title: "[Demande] "
+labels: ["enhancement", "à trier"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci pour ton idée ! / Thanks for your idea!
+        ⚠️ Ce ticket est **public** / This issue is **public**.
+  - type: textarea
+    id: besoin
+    attributes:
+      label: "Ton besoin / Your need"
+      description: "Ce que tu cherches à faire, et pourquoi c'est difficile aujourd'hui / What you want to do, and why it is hard today"
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: "Ce que tu proposes / Your suggestion"
+      description: "Comment tu l'imagines dans l'app (facultatif) / How you picture it in the app (optional)"
+  - type: input
+    id: plateforme
+    attributes:
+      label: "Plateforme / Platform"
+      placeholder: "iPhone · Android · Windows · toutes / all"

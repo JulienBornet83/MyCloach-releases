@@ -1,0 +1,53 @@
+name: "🐞 Signaler un bug / Report a bug"
+description: "Quelque chose ne marche pas dans MyCloach / Something is broken in MyCloach"
+title: "[Bug] "
+labels: ["bug", "à trier"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème ! / Thanks for reporting this issue!
+        ⚠️ Ce ticket est **public** : n'y mets jamais de clé API, de mot de passe ni d'information personnelle.
+        This issue is **public**: never paste an API key, password or personal information.
+        Astuce : dans l'app, *Discussions › ⋯ › Rapport de débogage* remplit ce formulaire pour toi.
+  - type: input
+    id: version
+    attributes:
+      label: "Version de MyCloach / MyCloach version"
+      description: "Visible dans Réglages › À propos / In Settings › About"
+      placeholder: "1.0.2 (build 12)"
+    validations:
+      required: true
+  - type: input
+    id: plateforme
+    attributes:
+      label: "Plateforme et appareil / Platform and device"
+      placeholder: "iPhone 15, iOS 26.1 · Windows 11 · Pixel 8, Android 16"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Que se passe-t-il ? / What happens?"
+      description: "Ce que tu as constaté, et ce que tu attendais à la place / What you saw, and what you expected instead"
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: "Comment le reproduire / Steps to reproduce"
+      placeholder: |
+        1. Ouvrir…
+        2. Appuyer sur…
+        3. …
+  - type: textarea
+    id: rapport
+    attributes:
+      label: "Rapport de débogage / Debug report"
+      description: "Rempli automatiquement depuis l'app (aucune clé ni mot de passe) / Filled in by the app (no keys or passwords)"
+      render: text
+  - type: textarea
+    id: captures
+    attributes:
+      label: "Captures d'écran / Screenshots"
+      description: "Glisse tes images ici / Drag your images here"

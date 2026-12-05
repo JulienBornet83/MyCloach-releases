@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "✉️ Pas de compte GitHub ? Écris-nous / No GitHub account? Email us"
+    url: "mailto:bugs@mycloach.com"
+    about: "Ton mail devient un ticket ici (sans ton adresse) / Your email becomes an issue here (without your address)"
+  - name: "📺 Aide et tutoriels / Help and tutorials"
+    url: "https://mycloach.com/guides.html"
+    about: "Créer ses clés, connecter ses comptes… / Create keys, connect accounts…"
